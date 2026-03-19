@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Mario Kart DS",
+        "file": "Mario Kart DS (USA) (En,Fr,De,Es,It).nds",
+        "description": "Racing — 32 MB"
+    },
+    {
+        "name": "New Super Mario Bros.",
+        "file": "New Super Mario Bros. (USA).nds",
+        "description": "Platformer — 32 MB"
+    },
+    {
+        "name": "Pokémon HeartGold",
+        "file": "Pokemon - HeartGold Version (USA).nds",
+        "description": "RPG — 128 MB"
+    },
+    {
+        "name": "Pokémon Platinum",
+        "file": "Pokemon - Platinum Version (USA) (Rev 1).nds",
+        "description": "RPG — 128 MB"
+    },
+    {
+        "name": "Pokémon SoulSilver",
+        "file": "Pokemon - SoulSilver Version (USA).nds",
+        "description": "RPG — 128 MB"
+    },
+    {
+        "name": "Super Mario 64 DS",
+        "file": "Super Mario 64 DS (USA) (Rev 1).nds",
+        "description": "3D Platformer — 16 MB"
+    }
+]
